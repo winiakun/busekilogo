@@ -579,12 +579,15 @@ export default function App() {
       <main className="flex-1 w-full max-w-[1440px] mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
         {/* Main Hero Title */}
         <section className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 pb-5">
-          <div className="space-y-1.5 max-w-2xl">
+          <div className="space-y-1 max-w-2xl">
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 [text-wrap:balance]">
               NGRESIKI <span className="text-blue-600">OTOMATIS</span>
             </h1>
-            <p className="text-sm text-slate-600 leading-relaxed">
-              Hapus logo berdasarkan gambar referensi dan ganti tulisan lama dengan tulisan baru secara rapi hanya pada halaman pertama dokumen PDF.
+            <p className="text-sm font-medium text-slate-600 leading-relaxed">
+              Busek Logo terus Ganti Sing Anyar
+            </p>
+            <p className="text-xs text-slate-400">
+              @copyright Kun Aguero
             </p>
           </div>
           <div className="flex items-center gap-3 text-xs text-slate-500 whitespace-nowrap shrink-0">
@@ -1125,6 +1128,13 @@ export default function App() {
           </div>
         </div>
       </main>
+
+      <footer className="bg-white border-t border-slate-200 px-4 sm:px-6 py-4 mt-auto">
+        <div className="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+          <span className="font-semibold text-slate-700">NGRESIKI OTOMATIS</span>
+          <span>@copyright Kun Aguero</span>
+        </div>
+      </footer>
     </div>
   );
 }
